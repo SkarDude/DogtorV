@@ -2,18 +2,62 @@
 enable: true
 topTitle: Testimonials
 title: >
-  ## What People Say About Me?
+  ## Paws and Applause
 
 testimonial:
-  - name: Ryan Cook
-    comment: Takimata sanctus est lorem ipsum dolor sit amet lorem ipsum dolor sit amet consetur sad ipscing elitr sed diam nonumy eirmod tempor invidunt labore dolore magna.
-    time: Jan 20, 2020
+  - name: Roni
+    comment: Why did I not know about this before. I could save so much money, time and effort. And No trauma in transporting my pets. It is absolutely the best service for common pets issues. The vet is awesome, caring, taking her time to listen. Thank you!
+    time: February 2024
     star: 5
-  - name: Justin Trudo
-    comment: Takimata sanctus est lorem ipsum dolor sit amet lorem ipsum dolor sit amet consetur sad ipscing elitr sed diam nonumy eirmod tempor invidunt labore dolore magna.
-    time: Jan 16, 2020
-    star: 4
-  - name: Franky Filth
-    comment: Takimata sanctus est lorem ipsum dolor sit amet lorem ipsum dolor sit amet consetur sad ipscing elitr sed diam nonumy eirmod tempor invidunt labore dolore magna.
-    time: Mar 08, 2020
-    star: 3
+  - name: Beth
+    comment: She not only treated our frenchie for a UTI but gave other things to consider, including testing at our family vet.
+    time: January 2024
+    star: 5
+  - name: Cassidy
+    comment: My visit with Dr.Hough was amazing today. She was able to put herself in the shoes of my dog which really made me feel as though my dog was in good hands!! Thank you for the advise and really hearing out my doggy’s issues!!
+    time: January 2024
+    star: 5
+  - name: Ashley
+    comment: This is the first time I've felt like a vet really listened to me. She explained in detail and related it in a way to make it all super easy to understand. I learned a lot more in 20 mins than I ever did in person. I'm happy I tried vetster and more so got to schedule with Dr. Hough.
+    time: December 2023
+    star: 5
+  - name: Emilee
+    comment: Didn’t feel rushed and asked many times if I had questions. Everything was answered to the fullest. Even sending me information for a specialist. Also very personal and down to earth. Very happy with my experience!
+    time: November 2023
+    star: 5
+  - name: Jessica
+    comment: We have a very difficult cat and this was a breeze to get her treatment for an issue without the drama and stress of taking her into a physical practice. Thank you￼ Dr. Veronica!
+    time: August 2023
+    star: 5
+  - name: Maria
+    comment: She relieved my fears at midnight. The script will be here tomorrow. Very thankful this exists.
+    time: July 2023
+    star: 5
+  - name: Khadija
+    comment: I felt like I could be open and honest especially her having a familiar background with the dogs and the same kind of issues. I didn't feel like I was being judged at any moment, I felt like I was finally being heard and also corrected on my end for things I may have looked over! Such a great doctor!!! One of the best
+    time: June 2023
+    star: 5
+  - name: Brett
+    comment: I was very happy to meet Dr. Hough. Although telehealth has its limits, she was able to see my kitten and reassured me that his breathing was OK, and he looked healthy and not in distress and gave me the confidence to continue monitoring worthwhile visit. ￼
+    time: January 2023
+    star: 5
+  - name: Carla
+    comment: Dr.Hough was very easy to talk to, clearly understood what was going on with my dog, and gave me clear instructions of what to do next, and when I should see a neighborhood Vet. Great experience.
+    time: December 2022
+    star: 5
+  - name: Mary
+    comment: I felt very comfortable with Dr. V. We did a video chat and she allowed me time to show her my baby's issue with her eyes. She could see what I was talking about and giving her the best info even if you don't think it has anything to do with the problem at hand. She told me what to do for OTC meds. And order 2 meds for me which was the easiest thing I have done since b4 2020. Thank Dr V. For your wonderful professional help. We need more people like you who loves animals.
+    time: November 2022
+    star: 5
+  - name: Angela
+    comment: I was feeling anxious about my cat's urinary issues, especially considering we've just moved to a new city and haven't established a primary vet yet. Dr. V took an appointment with short notice and gave me the sound advice I needed. I'm really pleased with my experience!
+    time: October 2022
+    star: 5
+  - name: Daniel
+    comment: Dr. Hough is like a walking encyclopedia. I have never encountered a vet who takes the time to explain things so well. She is well versed in oncology/cancer, and she perfectly answered my lingering questions about my dog's terminal cancer.
+    time: July 2022
+    star: 5
+  - name: Jean
+    comment: Dr. Hough was friendly, informative and so helpful. She gave me useful resources for me to consult about my dog's condition and suggested some directions to get more information and help. I really appreciate her dedication and passion for what she does, and I'd definitely connect with her again.
+    time: July 2022
+    star: 5
