@@ -60,12 +60,12 @@
           <img
             src="{{ .image }}"
             alt="hero-image"
-            style='
-                  -webkit-mask: url({{"images/hero/hero-mask-svg.png" | absURL }});
-                  -webkit-mask-repeat: no-repeat;
-                  -webkit-mask-size: contain;
-                  -webkit-mask-position: center center;
-                '
+            style="
+              -webkit-mask: url('https://dogtorv.me/images/hero/hero-mask-svg.png');
+              -webkit-mask-repeat: no-repeat;
+              -webkit-mask-size: contain;
+              -webkit-mask-position: center center;
+            "
           />
 
           {{ if .videoURL }}
