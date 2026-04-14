@@ -13,13 +13,17 @@ name = "About"
 url = "#about"
 weight = 2
 [[menu.main]]
+name = "Courses"
+url = "#courses"
+weight = 3
+[[menu.main]]
 name = "Blog"
 url = "#blog"
-weight = 3
+weight = 4
 [[menu.main]]
 name = "Contact"
 url = "contact"
-weight = 4
+weight = 5
 
 [params]
 blogPageURL = "blog"
@@ -31,7 +35,7 @@ googleAnalytics = "YOUR GOOGLE ANALYTICS CODE"
 logo = "images/site-navigation/logo.png"
 
 [params.address]
-address = "Arizona, Colorado, Pennsylvania, New York, Delaware"
+address = "Colorado | Arizona | Pennsylvania | New York | Delaware | California"
 email = "https://vetster.com/en-us/p/veronica-hough-prescott-az-07ed750"
 openingHours = "https://scholar.google.com/citations?user=WACR-iEAAAAJ&hl=en"
 phone = "https://www.linkedin.com/in/vhough/"

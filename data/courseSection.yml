@@ -1,0 +1,21 @@
+---
+enable: true
+topTitle: Courses
+title: >
+  ## Learn From a Vet
+
+courses:
+  - title: "The Prepared Pet Parent: First Aid Skills Taught by a Vet"
+    description: "Learn life-saving pet first aid skills from an emergency vet — CPR, choking, poisoning, wounds, and more. Be ready when it matters most."
+    image: "images/courses/first-aid.jpg"
+    url: "https://www.udemy.com/course/the-prepared-pet-parent-first-aid-skills-taught-by-a-vet/?referralCode=C07FE58C511B72C66B48"
+
+  - title: "Understanding Pet Nutrition the Vet-Approved Way"
+    description: "Cut through pet food confusion with science-backed guidance. Learn to decode labels, evaluate diets, and make confident feeding decisions."
+    image: "images/courses/nutrition.jpg"
+    url: "https://www.udemy.com/course/understanding-pet-nutrition-the-vet-approved-way/?referralCode=6AD94D2A505A60840BF3"
+
+  - title: "6-Figure Veterinary Telemedicine Business: Work From Home"
+    description: "Your complete guide to launching a profitable veterinary telemedicine practice — from platform setup to marketing and scaling."
+    image: "images/courses/telemedicine.jpg"
+    url: "https://www.udemy.com/course/6-figure-veterinary-telemedicine-business-work-from-home/?referralCode=4301324CD93465B30D35"

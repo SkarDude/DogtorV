@@ -1,4 +1,4 @@
-{{ with .Site.Data.testimonialSection }}
+{{ with hugo.Data.testimonialSection }}
 {{ if .enable }}
 <section class="section testimonial">
     <div class="testimonial__background_shape">
@@ -35,7 +35,7 @@
                         </ul>
                         {{ end }}
                         <p class="testimonial__slider_item-content"> {{ .comment | markdownify }} </p>
-                        <p class="testimonial__slider_item-author"><span>{{ .name }}</span> | {{ .time }}</p>
+                        <p class="testimonial__slider_item-author"><span>{{ .name }}</span></p>
                     </div>
                     {{ end }}
                 </div>

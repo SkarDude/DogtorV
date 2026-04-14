@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs ls:*)",
+      "Bash(du -sh /Users/alex.hough/Development/DogtorV/*)",
+      "Bash(git -C /Users/alex.hough/Development/DogtorV submodule status)",
+      "WebFetch(domain:www.udemy.com)",
+      "Bash(curl -sL \"https://img-c.udemycdn.com/course/480x270/6562679_7122_3.jpg\" -o /Users/alex.hough/Development/DogtorV/static/images/courses/first-aid.jpg)",
+      "Bash(curl -sL \"https://img-c.udemycdn.com/course/480x270/6470498_f693.jpg\" -o /Users/alex.hough/Development/DogtorV/static/images/courses/nutrition.jpg)",
+      "Bash(curl -sL \"https://img-c.udemycdn.com/course/480x270/6471422_e3a5.jpg\" -o /Users/alex.hough/Development/DogtorV/static/images/courses/telemedicine.jpg)",
+      "Bash(curl -sL \"https://img-c.udemycdn.com/course/750x422/6453345_6021.jpg\" -o /Users/alex.hough/Development/DogtorV/static/images/courses/nutrition.jpg)",
+      "Bash(curl -sL \"https://img-c.udemycdn.com/course/750x422/6394883_9b12.jpg\" -o /Users/alex.hough/Development/DogtorV/static/images/courses/telemedicine.jpg)",
+      "Bash(curl -sL \"https://img-c.udemycdn.com/course/750x422/6562679_7122_3.jpg\" -o /Users/alex.hough/Development/DogtorV/static/images/courses/first-aid.jpg)",
+      "Bash(git submodule:*)",
+      "Bash(git remote:*)"
+    ]
+  }
+}
